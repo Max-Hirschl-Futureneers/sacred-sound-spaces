@@ -1,7 +1,7 @@
-# Sacred Sound Spaces
+# Bodhi Saman – Website
 
-Microsite von Bodhi Saman (Markus Hirschl).
+Website von Markus Hirschl alias Bodhi Saman mit den Bereichen Transmission (Sacred Sound Spaces), Transform, Transit und Transvision.
 
-Gong und Fotos: MeteoriteGong Creation mit Pauline Fabry – https://www.paulinefabry.de/
+Gong und Fotos vom Ätna: MeteoriteGong Creation mit Pauline Fabry – https://www.paulinefabry.de/
 
 Schriften: Italiana und Jost (SIL Open Font License, siehe fonts/).
