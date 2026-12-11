@@ -344,3 +344,8 @@ body.lb-lock{overflow:hidden}
 .legal dt{color:var(--stone)}
 .legal .todo{color:var(--stone);font-style:italic}
 @media (max-width:560px){.legal dl{grid-template-columns:1fr;gap:.1rem}.legal dd{margin-bottom:.6rem}}
+
+/* 7. Methode auf Transform über die volle Breite */
+.instruments article:last-child:nth-child(3n+1){grid-column:1/-1}
+.instruments article:last-child:nth-child(3n+1) p{max-width:46rem}
+@media (max-width:860px){.instruments article:last-child:nth-child(3n+1){grid-column:auto}}
