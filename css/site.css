@@ -34,7 +34,7 @@ a:hover{color:var(--gold)}
 
 /* ---------- hero ---------- */
 .hero{min-height:100svh;display:grid;place-items:center;padding:6.5rem 1.25rem 3rem;text-align:center}
-.disc{position:relative;width:min(84vw,640px);aspect-ratio:1}
+.disc{position:relative;width:min(84vw,640px);aspect-ratio:1;margin:0 auto}
 .disc .img{position:absolute;inset:11%;clip-path:url(#scallop);-webkit-clip-path:url(#scallop)}
 .disc .img img{object-position:48% 46%}
 .disc svg.ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -333,3 +333,14 @@ footer nav a:hover{text-decoration:underline}
 .lightbox .top{position:absolute;left:clamp(1rem,3vw,2rem);top:1.1rem;font-family:var(--display);letter-spacing:.2em;font-size:1.05rem}
 @media (max-width:640px){.lightbox .prev,.lightbox .next{top:auto;bottom:.8rem;transform:none;width:2.6rem;height:2.6rem}.lightbox .bar{padding:0 4rem;font-size:.82rem}.lightbox .stage{inset:3.6rem .4rem 4.6rem}}
 body.lb-lock{overflow:hidden}
+
+/* Impressum */
+.legal .wrap{max-width:48rem}
+.legal h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:3rem 0 1rem}
+.legal h2:first-child{margin-top:0}
+.legal h3{font-size:clamp(1.4rem,2.4vw,1.8rem);margin:1.8rem 0 .4rem}
+.legal p,.legal dl{margin-bottom:1em}
+.legal dl{display:grid;grid-template-columns:max-content 1fr;gap:.4rem 1.5rem}
+.legal dt{color:var(--stone)}
+.legal .todo{color:var(--stone);font-style:italic}
+@media (max-width:560px){.legal dl{grid-template-columns:1fr;gap:.1rem}.legal dd{margin-bottom:.6rem}}
