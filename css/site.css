@@ -353,3 +353,23 @@ body.lb-lock{overflow:hidden}
 .more-h{font-size:clamp(1.5rem,2.6vw,2rem);margin:clamp(3.5rem,7vw,5rem) 0 1.6rem;color:var(--stone)}
 .instruments.mini h3{font-size:1.35rem;margin-bottom:.5rem}
 .instruments.mini p{font-size:.95rem}
+
+/* Transform: Methoden in Gruppen */
+.mgroups{display:grid;gap:clamp(4.5rem,9vw,8rem)}
+.mgroup{display:grid;grid-template-columns:5fr 7fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.mgroup.flip{grid-template-columns:7fr 5fr}
+.mgroup.flip .pic{order:2}
+.mgroup .pic{aspect-ratio:4/5;overflow:hidden;margin:0;position:sticky;top:6.5rem}
+.mgroup .kicker{color:var(--gold);font-size:.85rem;letter-spacing:.16em;text-transform:uppercase}
+.mgroup .gt{font-size:clamp(2.1rem,3.8vw,3rem);line-height:1.1;margin:.6rem 0 .7rem}
+.mgroup .intro{color:var(--stone);font-size:1.1rem;margin-bottom:1.8rem}
+.mlist{list-style:none;margin:0;padding:0}
+.mlist li{padding:1.2rem 0;border-top:1px solid var(--line)}
+.mlist li:last-child{border-bottom:1px solid var(--line)}
+.mlist h4{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1.2;margin:0 0 .3rem}
+.mlist p{margin:0}
+.mlist a{white-space:nowrap}
+.pills-h{margin-top:1.8rem;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--stone)}
+.pills{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:.8rem 0 0;padding:0}
+.pills li{border:1px solid var(--gold);border-radius:999px;padding:.3rem .95rem;font-size:.92rem}
+@media (max-width:860px){.mgroup,.mgroup.flip{grid-template-columns:1fr}.mgroup.flip .pic{order:0}.mgroup .pic{position:static;aspect-ratio:3/2}}
